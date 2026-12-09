@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CV-Luciana-De-Rose-Dev.md",
+                "file": "CV-Luciana-De-Rose-Completo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CV-Luciana-De-Rose-Dev"
+              "title": "CV-Luciana-De-Rose-Completo"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -212,10 +211,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c339858da0493639",
+  "active": "e36d1d0d337f3685",
   "lastOpenFiles": [
     "CV-Luciana-De-Rose-Completo.md",
-    "teste-261209-10.51.md",
-    "CV-Luciana-De-Rose-Dev.md"
+    "CV-Luciana-De-Rose-Dev.md",
+    "teste-261209-10.51.md"
   ]
 }
